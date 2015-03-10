@@ -1,4 +1,4 @@
-# Erika's detailed project plan
+# Detailed project plan
 > Go big or go home
 
 Re: [Lab 08](https://github.com/ycoady/UVic-Software-Evolution/issues/15)
@@ -21,7 +21,7 @@ We're bound by the information provided by colleagues as part of their Project 1
 Project schedule/Milestones
 ----------------
 
-_Deadline: Description of_
+_Deadline Date [DoW; Time needed]: Description of_
 
 March 10 [Tue; 1.5 hrs]:  Lab 08 - Generate project plan (timeline & Milestones)
 
@@ -29,7 +29,9 @@ March 13 [Fri; 3 hrs]: Determine web application requirements and how to impleme
 
 March 16 [Mon; 12 hrs]: Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens)
 
-March 17 [Tue; 1.5]: Lab 09 - Give update
+March 17 [Tue; 1.5 hrs]: Lab 09 - Give update
+
+March 19 [Thu; 1 hr]: Identify and sort Project 1 tools which will be easiest to integrate into the Hub
 
 March 23 [Mon; 6 hrs]: Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic)
 
