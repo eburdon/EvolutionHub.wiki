@@ -21,39 +21,24 @@ We're bound by the information provided by colleagues as part of their Project 1
 Project schedule/Milestones
 ----------------
 
-_Deadline Date [DoW; Time needed]: Description of_
-
-March 10 [Tue; 1.5 hrs]:  Lab 08 - Generate project plan (timeline & Milestones)
-
-March 13 [Fri; 3 hrs]: Determine web application requirements and how to implement/setup (front-end and server)
-
-March 16 [Mon; 12 hrs]: Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens)
-
-March 17 [Tue; 1.5 hrs]: Lab 09 - Give update
-
-March 19 [Thu; 1 hr]: Identify and sort Project 1 tools which will be easiest to integrate into the Hub
-
-March 23 [Mon; 6 hrs]: Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic)
-
-March 23 [Mon; 2 hrs]: Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase)
-
-March 23 [Mon; 1 hr]: Research content for Education center (8 laws, benchmarks people could use, more information links...)
-
-March 23 [Mon; 1 hr]: Research content for Research center (e.g., other tools people could use (Gource/Visualizations...))
-
-March 24 [Tue; 1.5 hrs]: Lab 10 - Give update
-
-March 26 [Thu; 4 hrs]: Include [relevant] information/content to Education and Research centers
-
-March 30 [Mon; 20 hrs]: Add remaining projects (question tools)
-
-March 30 [Mon; 3 hrs]: Add remaining code base analysis tools
-
-March 31 [Tue; 1.5 hrs]: Lab 11 - Give update; Finalize project
-
-<b>April 2nd [Thu]: Final commits (until 23:59)</b>
-
-April 3rd [Fri]: Project operational & Complete
+| Due Date | Task Description | Estimated time required (hours) | Status |
+|----------|------------------|---------------------------------|--------|
+| March 10 | Lab 08 - Generate project plan (timeline & Milestones) | 1.5 | Complete |
+| March 13 | Determine web application requirements and how to implement/setup (front-end and server) | 3 | In progress - Erika |
+| March 16 | Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens) | 12 | Unassigned |
+| March 17 | Lab 09 - Give update | 1.5 | N/A |
+| March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Unassigned |
+| March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Unassigned |
+| March 23 | Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase) | 2 | Unassigned |
+| March 23 | Research content for Education center (8 laws, benchmarks people could use, more information links...) | 1 | Unassigned |
+| March 23 | Research content for Research center (e.g., other tools people could use (Gource/Visualizations...)) | 2 | Unassigned |
+| March 24 | Lab 10 - Give update | 1.5 | N/A |
+| March 26 | Include [relevant] information/content to Education and Research centers | 4 | Unassigned |
+| March 30 | Add remaining projects (question tools) | 20 | Unassigned |
+| March 30 | Add remaining code base analysis tools | 3 | Unassigned |
+| March 31 | Lab 11 - Give update; Finalize project | 1.5 | Unassigned |
+| <b>April 2nd | Final commits (until 23:59)</b> | N/A | N/A |
+| April 3rd | Project operational & Complete | N/A | N/A |
 
 Notes
 -------
