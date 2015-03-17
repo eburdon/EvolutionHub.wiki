@@ -24,8 +24,8 @@ Project schedule/Milestones
 | Due Date | Task Description | Estimated time required (hours) | Status |
 |----------|------------------|---------------------------------|--------|
 | March 10 | Lab 08 - Generate project plan (timeline & Milestones) | 1.5 | Complete |
-| March 13 | Determine web application requirements and how to implement/setup (front-end and server) | 3 | In progress - Erika; <b>_late_</b> |
-| March 16 | Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens) | 12 | Unassigned |
+| March 13 | Determine web application requirements and how to implement/setup (front-end and server) | 3 | Complete |
+| March 16 | Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens) | 12 | Complete |
 | March 17 | Lab 09 - Give update | 1.5 | N/A |
 | March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Unassigned |
 | March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Unassigned |
