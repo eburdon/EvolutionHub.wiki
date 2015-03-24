@@ -27,11 +27,11 @@ Project schedule/Milestones
 | March 13 | Determine web application requirements and how to implement/setup (front-end and server) | 3 | Complete |
 | March 16 | Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens) | 12 | Complete |
 | March 17 | Lab 09 - Give update | 1.5 | N/A |
-| March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Unassigned |
-| March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Erika - _having trouble receiving server-side response_ |
-| March 23 | Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase) | 2 | Erika - _having trouble receiving server-side response_ |
-| March 23 | Research content for Education center (8 laws, benchmarks people could use, more information links...) | 1 | Unassigned |
-| March 23 | Research content for Research center (e.g., other tools people could use (Gource/Visualizations...)) | 2 | Unassigned |
+| March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Fraser & Erika |
+| March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Assigned: Fraser |
+| March 23 | Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase) | 2 | _closely tied to previous milestone_|
+| March 23 | Research content for Education center (8 laws, benchmarks people could use, more information links...) | 1 | Assigned: Erika |
+| March 23 | Research content for Research center (e.g., other tools people could use (Gource/Visualizations...)) | 2 | Assigned: Erika |
 | March 24 | Lab 10 - Give update | 1.5 | N/A |
 | March 26 | Include [relevant] information/content to Education and Research centers | 4 | Unassigned |
 | March 30 | Add remaining projects (question tools) | 20 | Unassigned |
