@@ -27,18 +27,22 @@ Project schedule/Milestones
 | March 13 | Determine web application requirements and how to implement/setup (front-end and server) | 3 | Complete |
 | March 16 | Build basic structure of application (e.g., "splash" pages for home, Education and Research centers, links between screens) | 12 | Complete |
 | March 17 | Lab 09 - Give update | 1.5 | N/A |
-| March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Fraser & Erika |
-| March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Assigned: Fraser |
-| March 23 | Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase) | 2 | _closely tied to previous milestone_|
-| March 23 | Research content for Education center (8 laws, benchmarks people could use, more information links...) | 1 | Assigned: Erika |
-| March 23 | Research content for Research center (e.g., other tools people could use (Gource/Visualizations...)) | 2 | Assigned: Erika |
+| March 19 | Identify and sort Project 1 tools which will be easiest to integrate into the Hub | 1 | Complete |
+| March 23 | Have (at least) one Project 1 tool executing from application (via Research Center - By Question/Topic) | 6 | Complete |
+| March 23 | Have (at least) one code base analysis tool executing from app (Via Research Center - By Codebase) | 2 | _closely tied to previous milestone_; Unfinished |
+| March 23 | Research content for Education center (8 laws, benchmarks people could use, more information links...) | 1 | Complete |
+| March 23 | Research content for Research center (e.g., other tools people could use (Gource/Visualizations...)) | 2 | Complete |
 | March 24 | Lab 10 - Give update | 1.5 | N/A |
-| March 26 | Include [relevant] information/content to Education and Research centers | 4 | Unassigned |
-| March 30 | Add remaining projects (question tools) | 20 | Unassigned |
-| March 30 | Add remaining code base analysis tools | 3 | Unassigned |
-| March 31 | Lab 11 - Give update; Finalize project | 1.5 | Unassigned |
+| March 26 | Include [relevant] information/content to Education and Research centers | 4 | Complete |
+| March 30 | Add remaining projects (question tools) | 20 | Future Work |
+| March 30 | Add remaining code base analysis tools | 3 | Future Work |
+| March 31 | Lab 11 - Give update; Finalize project | 1.5 | N/A |
 | <b>April 2nd | Final commits (until 23:59)</b> | N/A | N/A |
 | April 3rd | Project operational & Complete | N/A | N/A |
+
+Open the app and visit 'About' page to read <b>Future Work</b>.
+
+<b>Project Late</b> End-of-term stress and other classes caught up to us. However, we had a last-minute epiphany over repository/project execution, and as of April 4, 2015, App is working wonderfully. Presentation video currently being compiled and prepared for submission. See 'About' page for future work.
 
 Notes
 -------
