@@ -2,7 +2,16 @@
 
 | Relevant Task | Work Done | Time Spent | Date |
 |------|------------|--------------------|-------|
-| (N/A - Initalizations) | Generated Issues #1 and #2 (Readmes) | 30 minutes | March 10 |
+| (N/A - Initializations) | Generated Issues #1 and #2 (Readmes) | 30 minutes | March 10 |
+| Planning | Planned 'project execution' module | 2 hours | March 15 |
+| Issue #4 | Identify and sort Project 1 tools | 2 hours | March 19 |
+| N/A | Testing, debugging | 2 hours | March 21 |
+| Have one Project 1 tool executing from application | Added first draft of a module that will execute the project submodules | 5 hours | March 24 |
+| N/A | testing & debugging| 1 hour | March 24 |
+| N/A | Making refinements to executing projects | 5.5 hours | March 29 |
+| N/A | Added a modal dialog to specify options to run projects | 4 hours | April 3 |
+| N/A| Resolved issue with a project submodule which was caused by weird use of git by another group | 1 hour | April 3 |
+| Finalize project | Working to ready the application for deployment to Heroku | 3 hours | April 4 |
 
 # Erika
 
